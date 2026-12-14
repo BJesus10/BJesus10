@@ -13,7 +13,9 @@ Me interesa seguir aprendiendo y descubrir nuevas tecnologías.
 
 <p>Herramientas</p>
 <span> 
- 
+ <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white">
+ <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white">
+
 </span>  
 
 
