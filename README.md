@@ -9,9 +9,26 @@ Soy estudiante de la carrera de **Ingeniería de Sistemas**, actualmente me encu
 Estoy ampliando mis conocimientos en pentesting y análisis de SOC.
 Me interesa seguir aprendiendo y descubrir nuevas tecnologías.
 
-## 🤝 Connect with me
+<h2><img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="25px"> Habilidades</h2>
+
+<p>Herramientas</p>
+<span> 
+ 
+</span>  
+
+
+<h4>Plataformas</h4>
+<span>
+  <img src="https://img.shields.io/badge/HackTheBox-%239FEF00.svg?style=for-the-badge&logo=hackthebox&logoColor=black">
+ 
+</span>  
+
+## 🤝 Redes y Contacto
 <p align="center">
 	<a href="mailto:bryanjesus8@hotmail.com"><img img src="https://img.shields.io/badge/gmail-%23EA4335.svg?style=plastic&logo=gmail&logoColor=white" alt="Gmail"/></a>
 	<a href="https://www.linkedin.com/in/bjsr10/"><img src="https://img.shields.io/badge/linkedin-%230A66C2.svg?style=plastic&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 	<a href="https://github.com/BJesus10"><img src="https://img.shields.io/badge/github-%23181717.svg?style=plastic&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
+
+
+
