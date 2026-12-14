@@ -5,9 +5,19 @@ Hola, Soy Bryan Serrato
 	</a>
 </h1>
 
-Soy estudiante de la carrera de **Ingeniería de Sistemas**, actualmente me encuentro a mitad de mis estudios.  
-Estoy ampliando mis conocimientos en pentesting y análisis de SOC.
-Me interesa seguir aprendiendo y descubrir nuevas tecnologías.
+## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> Sobre mí
+
+<picture> <img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width = 250px></picture>
+
+<br><br>
+Soy estudiante de la carrera de **Ingeniería de Sistemas**, actualmente me encuentro a mitad de mis estudios. Orientándome hacía la ciberseguridad y con interese en Pentesting y analisis SOC.
+- 📖 Tengo un certificado de Web-RTA. Actualmente estoy en proceso de obtener la certificación eJPT.
+- 🧑‍💻 Estoy ampliando mis conocimientos en web pentesting y vulnerabilidades de seguridad.
+- ✔ Me interesa seguir aprendiendo y descubrir nuevas tecnologías.
+- Mis otros intereses, ⚽ Practicar deportes, 🕹️ eSports, 🎮 Jugar videojuegos y  🎵 Escuchar música.
+
+<br>
+
 
 <h2><img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="25px"> Habilidades</h2>
 
